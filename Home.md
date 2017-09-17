@@ -1,5 +1,5 @@
 ```laydown
-a,b
+a b
 hi, oh ok
 a->hi, b->oh ok
 ```
